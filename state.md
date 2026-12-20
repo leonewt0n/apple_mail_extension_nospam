@@ -1,1 +1,2 @@
 Approved SpamReturn same-account recovery. Director owns all files. T2 Gemini 4a25e993 VERIFIED review applied. T1 Mail scripting dictionary VERIFIED, live moves BLOCKED pending Automation permission and disposable mail. T3 Swift/JXA build, mock tests, first-run UI and installed signature VERIFIED. ~/Applications/SpamReturn.app started disabled. Next verify real provider sync, login, wake, flags and permissions.
+T4 VERIFIED installed 1.1, pluginkit registration, deep signature, mock suite and Mail Extensions listing. Extension checkbox off. Live signal and moves unverified.

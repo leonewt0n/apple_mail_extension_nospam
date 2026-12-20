@@ -18,3 +18,7 @@ Run ./build.sh with Xcode installed. The output is build/SpamReturn.app, ad hoc 
     cat Sources/Mail.js Tests/Recovery.js | osascript -l JavaScript -
 
 Live validation should use a disposable account with known read and flagged items. Check preview counts, destination and source after sync, then test new arrivals, wake and relaunch. Disable Open at login and quit before removing the app.
+
+## Mail extension in version 1.1
+
+Enable SpamReturn in Mail → Settings → Extensions. The sandboxed MailKit handler sends a local notification without message data when Mail downloads messages. The running companion can then check Junk sooner. Its periodic scans operate independently. To stop recovery, pause it in the menu bar. Disabling only the extension turns off the download notifications.

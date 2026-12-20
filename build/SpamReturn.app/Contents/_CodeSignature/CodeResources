@@ -11,6 +11,15 @@
 	</dict>
 	<key>files2</key>
 	<dict>
+		<key>PlugIns/SpamReturn.appex</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			p1/E/Gu7Hbjx8t3vowccZix4nvc=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"a75fc4fc6bbb1db8f1f2ddefa3071c662c789ef7"</string>
+		</dict>
 		<key>Resources/Mail.js</key>
 		<dict>
 			<key>hash2</key>

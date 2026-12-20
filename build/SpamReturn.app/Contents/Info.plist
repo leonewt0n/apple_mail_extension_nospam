@@ -4,8 +4,8 @@
 <key>CFBundleIdentifier</key><string>local.spamreturn.mac</string>
 <key>CFBundleExecutable</key><string>SpamReturn</string>
 <key>CFBundlePackageType</key><string>APPL</string>
-<key>CFBundleShortVersionString</key><string>1.0</string>
-<key>CFBundleVersion</key><string>1</string>
+<key>CFBundleShortVersionString</key><string>1.1</string>
+<key>CFBundleVersion</key><string>2</string>
 <key>LSUIElement</key><true/>
 <key>NSAppleEventsUsageDescription</key><string>SpamReturn needs Mail access to list mailboxes and return messages from selected Junk folders to Inbox.</string>
 </dict></plist>

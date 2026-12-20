@@ -86,6 +86,11 @@ func execute(_ request: Request) throws -> Data {
             run(Request(routes:selected,history:history))
         }
     }
+    func arrival() {
+        guard enabled, !busy, failures == 0 else { return }
+        // Coalesce download bursts and allow Mail to finish filing.
+        next = min(next, Date().addingTimeInterval(6))
+    }
     func run(_ request: Request) {
         guard !busy else { return }
         busy = true
@@ -220,8 +225,11 @@ struct Panel: View {
         Timer.scheduledTimer(withTimeInterval:2,repeats:true) { [weak self] _ in
             Task { @MainActor in self?.model.scan() }
         }
+        DistributedNotificationCenter.default().addObserver(self, selector:#selector(arrived(_:)),
+            name:.init("local.spamreturn.mac.arrival"), object:nil, suspensionBehavior:.coalesce)
         model.scan()
     }
+    @objc func arrived(_ notification: Notification) { model.arrival() }
     @objc func wake() { model.scan(force:true) }
     @objc func show() {
         NSApp.activate(ignoringOtherApps:true)
